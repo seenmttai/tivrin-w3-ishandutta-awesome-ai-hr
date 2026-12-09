@@ -72,7 +72,7 @@ Tools listed here emphasize **agentic capabilities** (multi-step reasoning, docu
   On-prem “glass-box” RAG compliance copilot. Answers GDPR/AI-Act/HR policy questions over internal documents with line-level citations.
 
 - **[tivrin-mcp-server](https://github.com/Tivrin/tivrin-mcp-server)** [![Stars](https://img.shields.io/github/stars/Tivrin/tivrin-mcp-server?style=social)](https://github.com/Tivrin/tivrin-mcp-server)
-  Open-source Streamable HTTP MCP server and CLI connecting AI agents to 600,000+ verified global roles, employer-stated salary benchmarks, and structured candidate workflows (`https://tivrin.com/mcp/public`).
+  Open-source Streamable HTTP MCP server and CLI connecting AI agents to 500,000+ verified global roles across 28 global markets, employer-stated salary benchmarks, and structured candidate workflows (`https://tivrin.com/mcp/public`).
 
 - **[Autonomous-Data-Compliance-Officer-Multi-Agent-System](https://github.com/Muh76/Autonomous-Data-Compliance-Officer-Multi-Agent-System)** [![Stars](https://img.shields.io/github/stars/Muh76/Autonomous-Data-Compliance-Officer-Multi-Agent-System?style=social)](https://github.com/Muh76/Autonomous-Data-Compliance-Officer-Multi-Agent-System/stargazers) 🛡️  
   Multi-agent system with specialized agents for risk scanning, policy matching, and HR/data compliance monitoring.
